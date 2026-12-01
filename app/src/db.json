@@ -1,0 +1,46 @@
+{
+ "tasks": [
+  {
+   "id": "task-1",
+   "text": "Buy groceries for the week",
+   "dueDate": "2026-12-01",
+   "priority": "normal",
+   "done": false
+  },
+  {
+   "id": "task-2",
+   "text": "Pay electricity bill",
+   "dueDate": "2026-11-28",
+   "priority": "high",
+   "done": false
+  },
+  {
+   "id": "task-3",
+   "text": "Book dentist appointment",
+   "dueDate": null,
+   "priority": "low",
+   "done": false
+  },
+  {
+   "id": "task-4",
+   "text": "Finish quarterly report draft",
+   "dueDate": "2026-11-25",
+   "priority": "high",
+   "done": true
+  },
+  {
+   "id": "task-5",
+   "text": "Water the office plants",
+   "dueDate": null,
+   "priority": "normal",
+   "done": true
+  },
+  {
+   "id": "task-6",
+   "text": "Renew library books",
+   "dueDate": "2026-12-15",
+   "priority": "low",
+   "done": false
+  }
+ ]
+}
